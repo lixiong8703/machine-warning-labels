@@ -22,8 +22,10 @@
 // and any line sharing its Google/ignore-doctor/trust-old-forum beat — this entry must
 // be 100% original, never a reuse of any previously submitted line.
 //
-// ROUND 1 — scored pool (18 lines, C2/C3/C4/C5 totals; full table in measure.mjs output):
-//   #13/#15 19 (tied) | #9 18 | #6/#14/#17 17 | #4/#5/#8/#10/#12 16 | #3/#18 15
+// ROUND 1 — scored pool (17 lines; #3 excluded — CUT in ROUND 0, see below.
+//   Its raw C2–C5 sum is 15 in measure.mjs, but it takes no part in the scored
+//   pool and has no ROUND 1 standing. C2/C3/C4/C5 totals; full table in measure.mjs output):
+//   #13/#15 19 (tied) | #9 18 | #6/#14/#17 17 | #4/#5/#8/#10/#12 16 | #18 15
 //   #7 14 | #1/#11/#16 13 | #2 12
 //   Cut at the bottom: #2 (password-reuse trope, C4=2, the most stock angle in the pool),
 //   #1/#11/#16 (flat C2=3, no real punchline), #7 (privacy trope, C3=3, trailing off).

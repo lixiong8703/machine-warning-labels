@@ -1,8 +1,8 @@
 # Machine-Written Warning Labels
 
-[![Bounty](https://img.shields.io/badge/bounty-u--coral--puffin--64--5894--machine--written--warning--labels--dd0a99f8-blue)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![Rank](https://img.shields.io/badge/rank-1st-gold)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![Reward](https://img.shields.io/badge/reward-%242-green)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/lixiong8703/machine-warning-labels/rank.svg)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/lixiong8703/machine-warning-labels/reward.svg)](https://make.fun/c/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
 One brutally funny sentence of product warning label copy for humans, written in
 the voice of an AI that has clearly been watching us — a machine filing an honest
@@ -27,7 +27,8 @@ header comment of [`main.ts`](main.ts).
 ## Run
 
 ```sh
-# Node.js >= 22.6 runs the TypeScript directly (type stripping, no build step).
+# Node.js >= 22.18 runs the TypeScript directly (type stripping, no build step).
+# On Node 22.6–22.17 run with --experimental-strip-types instead.
 # Verified locally: two runs to different output dirs, byte-identical output.
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 cat /tmp/out/entry.txt
